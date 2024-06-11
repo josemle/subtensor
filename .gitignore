@@ -34,4 +34,11 @@ specs/*.json
 *.orig
 
 # VSCode configuration
-.vscode
+
+# IntelliJ IDEA configuration
+.idea
+
+# Runtime upgrade snapshot
+bt.snap
+config.bat
+node_modules
